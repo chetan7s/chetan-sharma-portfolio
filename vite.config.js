@@ -8,7 +8,7 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: "/React_Vite_CICD_Github/",
+  base: "/chetan-sharma-portfolio/",
   server:{
     open: true,
     port: 3001,
